@@ -1,0 +1,6 @@
+# Versions this app is tested with. mediapipe 0.10.21 still ships mp.solutions.face_mesh,
+# which the detector uses; it needs numpy < 2.
+PySide6==6.12.1
+opencv-contrib-python==4.10.0.84
+mediapipe==0.10.21
+numpy==1.26.4
